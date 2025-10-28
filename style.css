@@ -9,6 +9,12 @@ html,
 body {
     height: 100%;
     width: 100%;
+  
+}
+
+
+button{
+    outline: 0.5px blue;
 }
 
 header {
@@ -54,4 +60,55 @@ header {
     border-radius: 2rem;
     background-color: blue;
     color: white;
+}
+
+/* main content */
+main{
+    width: 95%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: grey;
+    border-radius: 1rem;
+    padding: 1.75rem;
+    margin: auto;
+    
+
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.content h1{
+    font-size: 4rem;
+    font-weight: 500;
+}
+.img{
+    height: 500px;
+    width: 400px;
+}
+
+.img img{
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+     border-radius: 1rem;
+}
+.section-details{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.section-details h1{
+    font-size: 4rem;
+    font-weight: 400;
+}
+.section-details p{
+    opacity: 0.8;
 }
