@@ -9,11 +9,11 @@ html,
 body {
     height: 100%;
     width: 100%;
-  
+
 }
 
 
-button{
+button {
     outline: 0.5px blue;
 }
 
@@ -34,81 +34,139 @@ header {
     margin-left: 2rem;
 }
 
-.brand-name img{
+.brand-name img {
     height: 30px;
     width: 30px;
     border-radius: 0.75rem;
 }
-.nav{
+
+.nav {
     display: flex;
     gap: 2rem;
-  
-}
-.nav a{
-      text-decoration: none;
-      color: black;
+
 }
 
-.btn{
+.nav a {
+    text-decoration: none;
+    color: black;
+}
+
+.btn {
     display: flex;
     gap: 0.75rem;
     margin-right: 2rem;
-    
+
 }
-.btn button{
-    padding: 0.75rem;
+
+button {
+    padding: 0.75rem 1.25rem;
     border-radius: 2rem;
     background-color: blue;
     color: white;
 }
 
 /* main content */
-main{
+main {
     width: 95%;
     height: 80%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: grey;
+    background-color:#F6F7F9;
     border-radius: 1rem;
     padding: 1.75rem;
-    margin: auto;
-    
+    margin:auto;
 
 }
-.content{
+
+.content {
     display: flex;
     flex-direction: column;
     align-items: start;
     justify-content: center;
     gap: 1.5rem;
 }
-.content h1{
+
+.content h1 {
     font-size: 4rem;
     font-weight: 500;
 }
-.img{
+
+.img {
     height: 500px;
     width: 400px;
 }
 
-.img img{
-     height: 100%;
-     width: 100%;
-     object-fit: cover;
-     border-radius: 1rem;
+.img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
 }
-.section-details{
+
+.section-details {
     width: 100%;
     height: 20%;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+    margin: 1rem;
 }
-.section-details h1{
+
+.section-details h1 {
     font-size: 4rem;
     font-weight: 400;
 }
-.section-details p{
+
+.section-details p {
     opacity: 0.8;
 }
+
+.section-about {
+    height: 130%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F6F7F9;
+    margin: auto;
+    border-radius: 1rem;
+    padding: 1rem;
+    gap: 2rem;
+    padding: 1rem;
+    overflow: auto;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30rem;
+
+}
+.small-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1.25rem;
+
+}
+.small-about h1{
+    font-weight: 500;
+}
+.about p{
+    margin-top: 100px;
+    
+}
+.about-img{
+
+}
+.about-img img{
+    height: 600px;
+    width: 1200px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
