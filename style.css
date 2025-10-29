@@ -15,6 +15,7 @@ body {
 
 button {
     outline: 0.5px blue;
+
 }
 
 header {
@@ -72,10 +73,10 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color:#F6F7F9;
+    background-color: #F6F7F9;
     border-radius: 1rem;
     padding: 1.75rem;
-    margin:auto;
+    margin: auto;
 
 }
 
@@ -145,6 +146,7 @@ main {
     gap: 30rem;
 
 }
+
 .small-about {
     display: flex;
     flex-direction: column;
@@ -153,20 +155,80 @@ main {
     gap: 1.25rem;
 
 }
-.small-about h1{
+
+.small-about h1 {
     font-weight: 500;
 }
-.about p{
+
+.about p {
     margin-top: 100px;
-    
-}
-.about-img{
 
 }
-.about-img img{
+
+.about-img {}
+
+.about-img video {
     height: 600px;
     width: 1200px;
     object-fit: cover;
     border-radius: 1rem;
 }
 
+.section-service {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem;
+}
+
+.content-part {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.content-part p {
+    align-items: start;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.box2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.box2 div {
+    height: 300px;
+    width: 300px;
+    background-color:#F6F7F9;
+   
+    text-align: center;
+}
+.flex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border-radius: 1rem;
+}
+.flex h2{
+    font-weight: 400;
+}
+.flex p{
+    opacity: 0.75;
+}
+.service-button{
+    margin-top: 100px;
+}
