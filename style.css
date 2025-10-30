@@ -232,3 +232,70 @@ main {
 .service-button{
     margin-top: 100px;
 }
+
+.portfolio{
+    background-color: #F6F7F9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 2rem;
+    padding: 2rem;
+}
+.top{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.portfolio-text h1{
+    font-weight: 500;
+}
+.portfolio-img img{
+    height: 400px;
+    width: 600px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+.portfolio-img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1rem;
+}
+.portfolio-img h2, p{
+    text-align: center;
+}
+.port-text{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.flex-row{
+    display: flex;  
+    gap: 2rem;
+}
+.flex-row button{
+    background-color: white;
+    color: black;
+    margin-top: 1rem;
+}
+.portfolio-img  h2{
+    font-weight: 500;
+}
+.portfolio-img p{
+    font-size: 1rem;
+    opacity: 0.75;
+}
